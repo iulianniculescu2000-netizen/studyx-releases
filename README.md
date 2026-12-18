@@ -1,2 +1,3 @@
-# studyx-releases
-Actualizări și installere pentru StudyX (aplicația pentru studenți la medicină)
+﻿# StudyX Releases
+
+Pregătit pentru actualizările noului StudyX.
